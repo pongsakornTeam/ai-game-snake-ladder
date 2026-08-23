@@ -1,0 +1,75 @@
+# กฎระดับ repo — กฎเฉพาะ Unity อยู่ใน "My project/.gitignore"
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE / editors
+.vs/
+.vsconfig
+.idea/
+.consulo/
+.gradle/
+*.swp
+*.swo
+*~
+
+# ไฟล์ solution / project ที่ Unity สร้างใหม่ให้ทุกครั้งที่เปิด
+*.csproj
+*.unityproj
+*.booproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pidb.meta
+*.svd
+*.opendb
+*.VC.db
+*.tmp
+*.stackdump
+
+# Debug symbols
+*.pdb
+*.pdb.meta
+*.mdb
+*.mdb.meta
+
+# ความลับ / กุญแจเซ็นแอป — ห้ามขึ้น git เด็ดขาด
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.cer
+*.mobileprovision
+keystore.properties
+secrets.json
+*credentials*.json
+*serviceaccount*.json
+crashlytics-build.properties
+
+# ผลลัพธ์การ build
+*.apk
+*.aab
+*.ipa
+*.app
+*.exe
+*.x86
+*.x86_64
+*.unitypackage
+ExportedObj/
+
+# ไฟล์ชั่วคราวจากโปรแกรมทำโมเดล
+*.blend1
+*.blend2

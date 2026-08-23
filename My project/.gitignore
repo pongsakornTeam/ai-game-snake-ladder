@@ -1,0 +1,24 @@
+# Unity สร้างเองทั้งหมด — ผูกกับรากของโปรเจกต์นี้ด้วย "/" นำหน้า
+# เพื่อไม่ให้เผลอกลืนโฟลเดอร์ชื่อซ้ำกันที่อยู่ใน Assets/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Aa]rtifacts/
+
+# แคชและไฟล์ที่ import เข้ามาแล้วสร้างใหม่ได้
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+/[Aa]ssets/[Pp]lugins/[Ee]ditor/JetBrains*
+
+# เบ็ดเตล็ด
+sysinfo.txt
+InitTestScene*.unity*
+/[Cc]ollab[Ll]og.txt
